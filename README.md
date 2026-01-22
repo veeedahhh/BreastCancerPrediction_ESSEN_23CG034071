@@ -135,9 +135,9 @@ Course: Computer Science
 
 🔗 Links
 
-Live App:[]
+Live App:[Click here[]](https://breastcancerpredictionessen23cg034071-5kvd7blklvmwmvurchpkj2.streamlit.app/)
 
-GitHub Repository: []
+GitHub Repository: [Click here[]](https://github.com/veeedahhh/BreastCancerPrediction_ESSEN_23CG034071/)
 
 ✅ Conclusion
 
